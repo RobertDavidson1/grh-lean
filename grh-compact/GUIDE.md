@@ -1,7 +1,5 @@
 # Guide to the compact edition
 
-The proof is Levent Alpöge's, with Claude. This project is a shorter rewriting of Levent Alpöge's Lean proof (see <https://alpo.ge/remark.pdf>). It follows that proof's method; many steps are proved by other arguments, and parts of it, mostly background material, were ported from there and then rewritten.
-
 ## 1. The theorem, and what to read to trust it
 `New.grh` states that L(s, χ) ≠ 0 for re s > 1/2 and every Dirichlet character χ, the pole s = 1 of principal χ excepted. The functional equation gives RH and GRH for Dirichlet L-functions. To trust this, read `src/Statements.lean` (it imports only Mathlib), the five theorems of `src/Main.lean`, and, after a build, their `#print axioms` output (expected: `propext`, `Classical.choice`, `Quot.sound`). One trusts Lean's kernel and Mathlib's definitions of ζ and L. Lean checks neither comments nor this guide.
 
